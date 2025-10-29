@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "631dd176-9b40-4b2e-8b06-d40e993374ac"
+      }
+    },
+    "owner": "cyberswago"
   }
 }
